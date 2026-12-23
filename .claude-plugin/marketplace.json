@@ -8,6 +8,10 @@
     {
       "name": "radio-multi",
       "source": "./plugins/radio-multi"
+    },
+    {
+      "name": "session-tree",
+      "source": "./plugins/session-tree"
     }
   ]
 }

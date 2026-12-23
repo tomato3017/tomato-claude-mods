@@ -17,6 +17,7 @@ Answer `y` to add the marketplace, then choose a scope.
 | Plugin | Description |
 | --- | --- |
 | [radio-multi](plugins/radio-multi) | `/radio-multi` opens a pane of radio stations; the pick opens in your browser |
+| [session-tree](plugins/session-tree) | `/tree` shows a session and its forks as one tree and jumps to any point in it |
 
 ## Layout
 

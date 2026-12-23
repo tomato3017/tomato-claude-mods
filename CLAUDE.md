@@ -17,6 +17,15 @@ Adding a plugin: create `plugins/<name>/`, add an entry to `marketplace.json`, a
 - `hooks/register.tsx`: the whole mod: command registration, `command.run`, and the `ui.render` hook for the `Pane`.
 - `types/index.d.ts`: `PluginState` contract for every `$.state` key the module uses.
 
+## session-tree (`plugins/session-tree`)
+
+`/tree` draws the current session and its forks as one tree, and Enter goes to a point in it. Every branch is a session file of its own: files are tied by the `forkedFrom` on a fork's copied rows (or, after a jump to the first prompt, by `derived-from` beside this mod's "cleared" row), and a jump is `$.session.load` (resume, then branch ahead of a prompt).
+
+- `hooks/tree.ts`: pure logic, no `$`: parses transcripts, merges sessions, filters, plans a jump.
+- `hooks/view.tsx`: what each key does and the drawing; pure too.
+- `hooks/register.tsx`: the command, reading the files, the jump itself, and the `AbovePrompt` band. The prompt keeps the keyboard; a `ui.key` hook takes its keys while the band shows the tree (50 ms a key at most).
+- `tests/tree.test.tsx`: run with `claude plugin test plugins/session-tree`.
+
 ## Rules of this API
 
 - Helpers that receive `$` must be top-level function declarations, not closures inside `register`; `claude plugin validate` rejects `$` passed anywhere else.

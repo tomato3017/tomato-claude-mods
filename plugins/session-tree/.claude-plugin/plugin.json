@@ -1,0 +1,18 @@
+{
+  "name": "session-tree",
+  "version": "0.1.0",
+  "description": "/tree shows the current session and its forks as one tree and jumps to any point in it",
+  "author": {
+    "name": "tomato3017"
+  },
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "keywords": [
+    "session",
+    "branch",
+    "fork",
+    "tree"
+  ],
+  "repository": "https://github.com/tomato3017/tomato-claude-mods",
+  "homepage": "https://github.com/tomato3017/tomato-claude-mods/tree/main/plugins/session-tree"
+}
