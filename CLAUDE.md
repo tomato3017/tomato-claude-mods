@@ -26,6 +26,12 @@ Adding a plugin: create `plugins/<name>/`, add an entry to `marketplace.json`, a
 - `hooks/register.tsx`: the command, reading the files, the jump itself, and the `AbovePrompt` band. The prompt keeps the keyboard; a `ui.key` hook takes its keys while the band shows the tree (50 ms a key at most).
 - `tests/tree.test.tsx`: run with `claude plugin test plugins/session-tree`.
 
+## zed (`plugins/zed`)
+
+`/zed` opens the session's project root (`$.session.root()`) with `zeditor`, falling back to `open -a Zed` (macOS).
+
+- `hooks/register.tsx`: the whole mod. It keeps no state, so there is no `types/`.
+
 ## Rules of this API
 
 - Helpers that receive `$` must be top-level function declarations, not closures inside `register`; `claude plugin validate` rejects `$` passed anywhere else.

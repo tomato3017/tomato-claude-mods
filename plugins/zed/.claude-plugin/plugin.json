@@ -1,0 +1,12 @@
+{
+  "name": "zed",
+  "version": "0.1.0",
+  "description": "/zed opens the current project in Zed",
+  "author": {
+    "name": "tomato3017"
+  },
+  "license": "MIT",
+  "keywords": ["zed", "editor"],
+  "repository": "https://github.com/tomato3017/tomato-claude-mods",
+  "homepage": "https://github.com/tomato3017/tomato-claude-mods/tree/main/plugins/zed"
+}

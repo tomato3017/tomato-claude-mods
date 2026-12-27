@@ -12,6 +12,10 @@
     {
       "name": "session-tree",
       "source": "./plugins/session-tree"
+    },
+    {
+      "name": "zed",
+      "source": "./plugins/zed"
     }
   ]
 }
